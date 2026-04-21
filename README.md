@@ -1,69 +1,69 @@
 # 👋 Hi, I’m Selen
 
-I’m an architect who codes, working at the intersection of architecture, BIM, and software development for the AEC industry.  
-My focus is on building digital tools that combine design thinking with automation, computer vision, and AI-driven workflows.
+I’m an AEC Tech developer working at the intersection of BIM, AI, and data systems.  
+My work focuses on transforming building data (IFC models, floor plans, point clouds) into structured, machine-readable and semantically meaningful representations for digital twin applications.
 
 ---
 
 ## 🔬 Current Focus
-- Computer Vision and Vision–Language Models (VLMs)
-- Automated annotation and data enrichment in architectural drawings
-- IFC-based workflows for Digital Twin applications
-- Web-based BIM and IFC visualization tools
+- BIM data pipelines and IFC-based workflows  
+- Semantic structuring of building data (graph-based representations)  
+- Computer Vision and Vision–Language Models (VLMs) for spatial understanding  
+- Web-based 3D BIM visualization and digital twin interfaces  
 
 ---
 
 ## 🛠 Tech Stack
 
 ### Programming
-- JavaScript, Python, Node.js
+- Python, C#, JavaScript (Node.js)
+
+### BIM & Data
+- IFC, IfcOpenShell  
+- Revit, Archicad  
+- BIM data processing, structuring, and enrichment  
+- Knowledge graph concepts, RDF  
+- MongoDB, PostgreSQL  
 
 ### Computer Vision & AI
+- YOLOv8, U-Net  
 - OpenCV  
-- YOLOv8  
-- SAHI  
 - Vision–Language Models (VLMs)  
-- LLM-based pipelines for visual understanding
+- LLM-based pipelines for spatial and visual reasoning  
 
-### AEC & BIM
-- Revit, Archicad  
-- IFC-based workflows  
-- BIM data processing and enrichment
+### Web & 3D Visualization
+- xeokit, ThatOpen Components  
+- Web-based IFC viewers  
+- Interactive 3D visualization in the browser  
 
-### Web & Visualization
-- HTML, CSS  
-- Web-based 3D BIM / IFC viewers  
-- Interactive visualization in the browser
-
-### Data & Infrastructure
-- MongoDB, PostgreSQL  
-- Docker
+### Infrastructure
+- FastAPI  
+- Docker  
 
 ---
 
-## 📌 Selected Private Projects
-Most of my recent work is part of academic research and company projects and is therefore private.  
+## 📌 Selected Work
+Most of my recent work is part of academic research and industry projects and is therefore private.  
 Representative examples include:
 
-- **IFC Viewer**  
-  Web-based visualization of IFC models with advanced interaction and filtering features.
+- **IFC-based Digital Twin Platform**  
+  Designed APIs and data flows to manage and query structured BIM data, combined with a web-based 3D IFC viewer for interactive exploration.
 
-- **CV-Based Construction Reporting**  
-  Computer vision–driven detection and reporting workflows for construction site monitoring.
-
-- **Fusion Lab AEC Prototypes**  
-  Experimental web-based tools combining BIM data, 3D visualization, and automation.
+- **Computer Vision–Based Construction Reporting**  
+  Built an end-to-end CV + LLM pipeline for automated reporting and productivity tracking on construction sites.
 
 ---
 
 ## 🎓 Academic Work
-**Master’s Thesis**  
-*Hybrid Vision–Language Framework for Generative Annotation Placement in Complex Architectural Floor Plans*  
-*(Computer Vision and VLMs)*
+**MSc Thesis — TU Munich**  
+*Hybrid Vision–Language Framework for Generative Annotation Placement in Architectural Floor Plans*
+
+- Combined computer vision and VLMs to infer spatial semantics from raster floor plans  
+- Modeled outputs as graph structures to enable semantic querying and structured representations  
 
 ---
 
 ## 🤝 Collaboration
-I enjoy collaborating with architects, engineers, and developers to rethink traditional AEC workflows and build practical, scalable software solutions.
+Interested in building data-driven systems for the built environment, especially at the intersection of BIM, AI, and semantic data.
 
-📫 Feel free to reach out or request a walkthrough of selected projects.
+📫 Feel free to reach out or request a walkthrough of selected work.
