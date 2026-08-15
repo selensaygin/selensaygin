@@ -1,7 +1,6 @@
 # 👋 Hi, I’m Selen
 
-I’m an AEC Tech developer working at the intersection of BIM, AI, and data systems.  
-My work focuses on transforming building data (IFC models, floor plans, point clouds) into structured, machine-readable and semantically meaningful representations for digital twin applications.
+Software Engineer with hands-on experience in Digital Twin architecture, data interoperability, and AI-powered systems for complex engineering domains. Skilled in transforming large-scale structured data into machine-readable formats for cross-system integration, with practical exposure to LLMs, VLMs, computer vision, and scalable backend design.
 
 ---
 
