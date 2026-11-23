@@ -1,68 +1,83 @@
-# 👋 Hi, I’m Selen
+# 👋 Hi, I'm Selen
 
-Software Engineer with hands-on experience in Digital Twin architecture, data interoperability, and AI-powered systems for complex engineering domains. Skilled in transforming large-scale structured data into machine-readable formats for cross-system integration, with practical exposure to LLMs, VLMs, computer vision, and scalable backend design.
+Forward Deployed Engineer working at the intersection of AI and software development. Experienced in building AI-powered applications, multimodal pipelines, and data-driven solutions using Python, C#, LLMs, Vision-Language Models, and Computer Vision. Interested in bridging AI research and practical software engineering to solve real-world challenges.
 
 ---
 
-## 🔬 Current Focus
-- BIM data pipelines and IFC-based workflows  
-- Semantic structuring of building data (graph-based representations)  
-- Computer Vision and Vision–Language Models (VLMs) for spatial understanding  
-- Web-based 3D BIM visualization and digital twin interfaces  
+## 🔬 Areas of Interest
+- Applied AI, LLMs, and Vision-Language Models
+- Multimodal AI pipelines and intelligent document processing
+- Computer Vision and machine learning
+- Backend development, REST APIs, and data pipelines
+- Data interoperability, knowledge graphs, and Digital Twins
 
 ---
 
 ## 🛠 Tech Stack
 
-### Programming
-- Python, C#, JavaScript (Node.js)
+### Programming Languages
+- Python, C#, JavaScript
 
-### BIM & Data
-- IFC, IfcOpenShell  
-- Revit, Archicad  
-- BIM data processing, structuring, and enrichment  
-- Knowledge graph concepts, RDF  
-- MongoDB, PostgreSQL  
+### AI & Machine Learning
+- Large Language Models (LLMs)
+- Vision-Language Models (VLMs)
+- Computer Vision: OpenCV, YOLOv8, U-Net
+- Object Detection and Semantic Segmentation
+- Prompt Engineering and Multimodal AI
+- Graph Neural Networks (GNNs), PyTorch
 
-### Computer Vision & AI
-- YOLOv8, U-Net  
-- OpenCV  
-- Vision–Language Models (VLMs)  
-- LLM-based pipelines for spatial and visual reasoning  
+### Backend & Software Development
+- FastAPI, Node.js, REST APIs
+- Full-stack Application Development
+- Git, GitHub, Docker, Postman
 
-### Web & 3D Visualization
-- xeokit, ThatOpen Components  
-- Web-based IFC viewers  
-- Interactive 3D visualization in the browser  
+### Data Engineering & Databases
+- Data Pipelines and ETL Workflows
+- PostgreSQL, MongoDB
+- Knowledge Graphs and Graph-based Representations
+- Data Processing and Interoperability
 
-### Infrastructure
-- FastAPI  
-- Docker  
+### Cloud & Infrastructure
+- AWS S3
+- Google Cloud Platform (Maps API)
+
+### BIM & Spatial Technologies
+- IFC, IfcOpenShell
+- Revit, Archicad, AutoCAD, Dynamo
+- That Open Components, Blender, Autodesk Forma
+- Point Cloud Processing and 3D Visualization
 
 ---
 
 ## 📌 Selected Work
-Most of my recent work is part of academic research and industry projects and is therefore private.  
-Representative examples include:
 
-- **IFC-based Digital Twin Platform**  
-  Designed APIs and data flows to manage and query structured BIM data, combined with a web-based 3D IFC viewer for interactive exploration.
+Most of my recent work is part of academic research and industry projects and is therefore private. Some areas I have worked on include:
 
-- **Computer Vision–Based Construction Reporting**  
-  Built an end-to-end CV + LLM pipeline for automated reporting and productivity tracking on construction sites.
+- **AI-Powered Document Processing**  
+  Developed components of multimodal AI pipelines combining LLMs and VLMs to extract structured information from PDF documents.
+
+- **Digital Twin & Data Interoperability**  
+  Developed data processing workflows for large-scale engineering and BIM data, including IFC-based pipelines and interactive 3D visualization.
+
+- **Computer Vision-Based Automation**  
+  Built an AI workflow combining YOLOv8, FastAPI, and LLMs for automated construction reporting.
 
 ---
 
-## 🎓 Academic Work
-**MSc Thesis — TU Munich**  
-*Hybrid Vision–Language Framework for Generative Annotation Placement in Architectural Floor Plans*
+## 🎓 Academic Background
 
-- Combined computer vision and VLMs to infer spatial semantics from raster floor plans  
-- Modeled outputs as graph structures to enable semantic querying and structured representations  
+**M.Sc. Information Technologies for the Built Environment — Technical University of Munich (TUM)**
+
+**Master's Thesis:** *Room Type Classification in Architectural Floor Plans: Leveraging Large Language and Vision-Language Models*
+
+- Developed a multimodal AI pipeline combining GNNs, LLMs, and Vision-Language Models.
+- Evaluated zero-shot and few-shot approaches for semantic classification.
+- Explored graph-based spatial representations and structured reasoning.
 
 ---
 
 ## 🤝 Collaboration
-Interested in building data-driven systems for the built environment, especially at the intersection of BIM, AI, and semantic data.
 
-📫 Feel free to reach out or request a walkthrough of selected work.
+Interested in AI-powered applications, intelligent automation, software engineering, and data-driven solutions across different domains.
+
+📫 Feel free to reach out or connect with me!
